@@ -37,7 +37,7 @@ class AppTest {
             .extract().response();
 
     assertEquals(200, response.statusCode(), "неверный статус код");
-    assertEquals(1, response.jsonPath().getInt("id"), "неверный id");
+    assertEquals(1, response.jsonPath().getInt("id"));
     assertEquals("Buddy", response.jsonPath().getString("name"));
     assertEquals("available", response.jsonPath().getString("status"));
 
