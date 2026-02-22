@@ -126,3 +126,4 @@ java-learning-project/
 - **AppTest.java** — тест, который проверяет метод `add`.
 
 Удачи в обучении!
+# aqa-intensive
